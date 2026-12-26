@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon Ndop : ton prénom devient un tissu</title>
+<meta name="description" content="Écris ton prénom : le code tisse un ndop qui n'appartient qu'à toi. Exemple de projet du hackathon Art & Code du Club STEAM.">
+<!-- aperçu du lien quand on le partage (WhatsApp, Facebook...) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mon Ndop : ton prénom devient un tissu">
+<meta property="og:description" content="Écris ton prénom : le code tisse un ndop qui n'appartient qu'à toi. Exemple de projet du hackathon Art &amp; Code du Club STEAM.">
+<meta property="og:url" content="https://kap-coder.github.io/mon-ndop/">
+<meta property="og:image" content="https://kap-coder.github.io/mon-ndop/apercu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Mon Ndop</h1>
+    <p>Écris ton prénom&nbsp;: le code tisse un ndop qui n'appartient qu'à toi.</p>
+  </header>
+
+  <form id="formulaire" autocomplete="off">
+    <label for="prenom" class="cache">Ton prénom</label>
+    <input id="prenom" name="prenom" placeholder="Ton prénom" maxlength="20" spellcheck="false">
+    <button id="tisser" type="submit">Tisser</button>
+  </form>
+
+  <figure>
+    <canvas id="toile" aria-label="Ton tissu ndop"></canvas>
+    <figcaption id="legende">Ton ndop apparaîtra ici.</figcaption>
+  </figure>
+
+  <div class="actions">
+    <button id="danser" type="button" disabled>Fais-le danser</button>
+    <button id="porter" type="button" disabled>Le porter</button>
+    <button id="telecharger" type="button" disabled>Télécharger</button>
+  </div>
+  <p id="etat" class="etat" aria-live="polite"></p>
+
+  <footer>Exemple de projet · Hackathon Art &amp; Code · Club STEAM, Université de Bertoua</footer>
+</main>
+<script src="ndop.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

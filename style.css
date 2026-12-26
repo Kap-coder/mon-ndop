@@ -1,0 +1,49 @@
+:root {
+  --coton: #F3ECDF;
+  --indigo: #1A2A5E;
+  --indigo-clair: #3B4C86;
+  --orange: #E8701A;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--coton); color: var(--indigo); }
+body { font: 16px/1.45 Poppins, system-ui, sans-serif; }
+main { max-width: 480px; margin: 0 auto; padding: 18px 20px 28px; }
+
+header h1 {
+  margin: 0; font: 400 52px/1 "DM Serif Display", Georgia, serif; letter-spacing: -.5px;
+}
+header h1::after {             /* une petite frise de couture sous le titre */
+  content: ""; display: block; width: 132px; height: 6px; margin-top: 10px;
+  background: radial-gradient(circle, var(--orange) 2.5px, transparent 3px) 0 0 / 12px 6px repeat-x;
+}
+header p { margin: 10px 0 14px; font-size: 15px; }
+
+form { display: flex; gap: 10px; margin-bottom: 16px; }
+input {
+  flex: 1; min-width: 0; padding: 10px 2px 8px; border: 0; border-bottom: 3px solid var(--indigo);
+  background: transparent; color: var(--indigo); font: 600 22px Poppins, system-ui, sans-serif; outline: none;
+}
+input::placeholder { color: rgba(26, 42, 94, .38); }
+input:focus { border-bottom-color: var(--orange); }
+
+button {
+  padding: 10px 16px; border: 3px solid var(--indigo); border-radius: 0; background: var(--indigo); color: var(--coton);
+  font: 700 15px Poppins, system-ui, sans-serif; cursor: pointer;
+}
+button:disabled { opacity: .35; cursor: default; }
+button.secondaire, .actions button { background: transparent; color: var(--indigo); }
+button.actif { background: var(--orange); border-color: var(--orange); color: #fff; }
+button:not(:disabled):active, button.appuye { transform: translateY(2px); }
+
+figure { margin: 0; }
+canvas { display: block; width: 100%; aspect-ratio: 3 / 4; background: var(--indigo); }
+figcaption { margin-top: 8px; font-size: 14px; min-height: 20px; }
+
+.actions { display: flex; gap: 8px; margin-top: 14px; }
+.actions button { flex: 1; padding: 9px 4px; font-size: 13px; }
+.etat { min-height: 20px; margin: 8px 0 0; font-size: 13px; color: var(--indigo-clair); }
+footer { margin-top: 18px; font-size: 12px; color: var(--indigo-clair); }
+.cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* mode capture (vidéo de présentation) : pas de curseur clignotant */
+.capture input { caret-color: transparent; }
