@@ -63,3 +63,7 @@ for (const cellule of grille) {
 - Remplacer le prénom par autre chose : une date de naissance, un proverbe, un nom de village…
 
 Ce n'est qu'un exemple : à toi d'inventer ton propre projet !
+
+## Licence
+
+Code sous licence [MIT](LICENSE) : tu peux le reprendre, le modifier et le partager librement, à condition de garder la mention de la licence.
